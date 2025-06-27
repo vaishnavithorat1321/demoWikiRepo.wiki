@@ -35,7 +35,7 @@ In this wiki page you can find a small tutorial on the markdown language.
 ### Add video
 <div align="left">
   <a href="https://www.youtube.com/watch?v=qnnkAWP55Ww">
-    <img src="https://www.youtube.com/watch?v=qnnkAWP55Ww" style={width="100%"}/>
+    <img src="https://img.youtube.com/vi/qnnkAWP55Ww/0.jpg" style="width:100%;">
   </a>
 </div>
 
