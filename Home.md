@@ -16,3 +16,11 @@ In this wiki page you can find a small tutorial on the markdown language.
 |Content| The conceptual information can be descriptive|
 |Reference| The information that can be used as a reference and can be displayed in the form of the tables|
 
+
+## Add image
+![A macbook, a pen and a diary](https://github.com/vaishnavithorat1321/demoWikiRepo/blob/main/notepad-laptop-concept.jpg)
+---
+## Add link
+[github link](https://github.com/)
+
+[Send mail to author](mailto:vaishnavi.thorat@positsource.com)
